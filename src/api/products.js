@@ -7,3 +7,13 @@ export async function fetchProducts() {
 
   return data.products;
 }
+
+export async function fetchCategories() {
+  const response = await fetch("https://dummyjson.com/products/category-list");
+
+  if (!response.ok) throw new Error("Failed to fetch Product Categories");
+
+  const data = await response.json();
+
+  return data;
+}

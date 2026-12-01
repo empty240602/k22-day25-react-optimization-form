@@ -28,6 +28,13 @@ export function Header() {
           >
             Products
           </Link>
+
+          <Link
+            to="/register"
+            className="font-medium text-gray-500 hover:text-gray-900 text-sm transition-colors"
+          >
+            Register
+          </Link>
         </nav>
       </div>
     </header>

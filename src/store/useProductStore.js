@@ -4,11 +4,14 @@ export const useProductStore = create((set) => ({
   searchText: "",
   filter: "all",
   favoriteIds: [],
+  sort: "default",
+  priceFilter: "all",
+  category: "all",
   setSearchText: (text) => {
     set({ searchText: text });
   },
   setFilter: (filter) => {
-    set({ filter: filter });
+    set({ filter });
   },
   toggleFavorite: (id) => {
     set((state) => {
@@ -20,5 +23,14 @@ export const useProductStore = create((set) => ({
           : [...state.favoriteIds, id],
       };
     });
+  },
+  setSort: (sort) => {
+    set({ sort });
+  },
+  setPriceFilter: (priceFilter) => {
+    set({ priceFilter });
+  },
+  setCategoryFilter: (category) => {
+    set({ category });
   },
 }));
